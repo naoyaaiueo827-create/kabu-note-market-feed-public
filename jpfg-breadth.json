@@ -362,6 +362,14 @@
       "upVolume": 1621733.4,
       "downVolume": 834583.9,
       "complete": true
+    },
+    {
+      "date": "2026-12-02",
+      "advancers": 934,
+      "decliners": 549,
+      "upVolume": 1180298.5,
+      "downVolume": 1541797.2,
+      "complete": true
     }
   ]
 }
