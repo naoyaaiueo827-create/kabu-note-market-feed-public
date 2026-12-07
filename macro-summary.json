@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "market-only-latest-public-reference; NOT KABU NOTE backend state",
-  "generatedAt": "2026-12-06T04:11:38.569Z",
+  "generatedAt": "2026-12-07T04:27:18.445Z",
   "status": "complete",
   "source": "Federal Reserve Bank of St. Louis FRED",
   "indicators": [
@@ -15,7 +15,7 @@
         "date": "2026-12-03",
         "value": 5.08
       },
-      "verifiedAt": "2026-12-06T04:11:38.569Z",
+      "verifiedAt": "2026-12-07T04:27:18.445Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -28,7 +28,7 @@
         "date": "2026-12-03",
         "value": 4.86
       },
-      "verifiedAt": "2026-12-06T04:11:38.569Z",
+      "verifiedAt": "2026-12-07T04:27:18.445Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -41,7 +41,7 @@
         "date": "2026-12-03",
         "value": 18.46
       },
-      "verifiedAt": "2026-12-06T04:11:38.569Z",
+      "verifiedAt": "2026-12-07T04:27:18.445Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -54,7 +54,7 @@
         "date": "2026-12-03",
         "value": 3.89
       },
-      "verifiedAt": "2026-12-06T04:11:38.569Z",
+      "verifiedAt": "2026-12-07T04:27:18.445Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -67,7 +67,7 @@
         "date": "2026-11-23",
         "value": 159.28
       },
-      "verifiedAt": "2026-12-06T04:11:38.569Z",
+      "verifiedAt": "2026-12-07T04:27:18.445Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -80,7 +80,7 @@
         "date": "2026-11-01",
         "value": 4
       },
-      "verifiedAt": "2026-12-06T04:11:38.569Z",
+      "verifiedAt": "2026-12-07T04:27:18.445Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -93,7 +93,7 @@
         "date": "2026-10-01",
         "value": 2.755
       },
-      "verifiedAt": "2026-12-06T04:11:38.569Z",
+      "verifiedAt": "2026-12-07T04:27:18.445Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -106,7 +106,7 @@
         "date": "2026-09-01",
         "value": 2.4
       },
-      "verifiedAt": "2026-12-06T04:11:38.569Z",
+      "verifiedAt": "2026-12-07T04:27:18.445Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -119,7 +119,7 @@
         "date": "2026-09-01",
         "value": 3.0662710188
       },
-      "verifiedAt": "2026-12-06T04:11:38.569Z",
+      "verifiedAt": "2026-12-07T04:27:18.445Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -132,7 +132,7 @@
         "date": "2026-07-01",
         "value": 599455.9
       },
-      "verifiedAt": "2026-12-06T04:11:38.569Z",
+      "verifiedAt": "2026-12-07T04:27:18.445Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -145,7 +145,7 @@
         "date": "2026-12-04",
         "value": 59944.73
       },
-      "verifiedAt": "2026-12-06T04:11:38.569Z",
+      "verifiedAt": "2026-12-07T04:27:18.445Z",
       "dataStatus": "fresh_fetch"
     }
   ],
