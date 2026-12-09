@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "market-only-latest-public-reference; NOT KABU NOTE backend state",
-  "generatedAt": "2026-12-08T08:28:41.003Z",
+  "generatedAt": "2026-12-09T07:50:07.745Z",
   "status": "complete",
   "source": "Federal Reserve Bank of St. Louis FRED",
   "indicators": [
@@ -12,10 +12,10 @@
       "source": "Federal Reserve Bank of St. Louis FRED",
       "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
       "latest": {
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "value": 5.01
       },
-      "verifiedAt": "2026-12-08T08:28:41.003Z",
+      "verifiedAt": "2026-12-09T07:50:07.745Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -25,10 +25,10 @@
       "source": "Federal Reserve Bank of St. Louis FRED",
       "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
       "latest": {
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "value": 4.79
       },
-      "verifiedAt": "2026-12-08T08:28:41.003Z",
+      "verifiedAt": "2026-12-09T07:50:07.745Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -38,10 +38,10 @@
       "source": "Federal Reserve Bank of St. Louis FRED",
       "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
       "latest": {
-        "date": "2026-12-04",
-        "value": 21.67
+        "date": "2026-12-07",
+        "value": 23.26
       },
-      "verifiedAt": "2026-12-08T08:28:41.003Z",
+      "verifiedAt": "2026-12-09T07:50:07.745Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -51,10 +51,10 @@
       "source": "Federal Reserve Bank of St. Louis FRED",
       "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF",
       "latest": {
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "value": 3.89
       },
-      "verifiedAt": "2026-12-08T08:28:41.003Z",
+      "verifiedAt": "2026-12-09T07:50:07.745Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -64,10 +64,10 @@
       "source": "Federal Reserve Bank of St. Louis FRED",
       "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS",
       "latest": {
-        "date": "2026-11-23",
-        "value": 159.28
+        "date": "2026-12-04",
+        "value": 160.55
       },
-      "verifiedAt": "2026-12-08T08:28:41.003Z",
+      "verifiedAt": "2026-12-09T07:50:07.745Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -80,7 +80,7 @@
         "date": "2026-11-01",
         "value": 4
       },
-      "verifiedAt": "2026-12-08T08:28:41.003Z",
+      "verifiedAt": "2026-12-09T07:50:07.745Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -93,7 +93,7 @@
         "date": "2026-10-01",
         "value": 2.755
       },
-      "verifiedAt": "2026-12-08T08:28:41.003Z",
+      "verifiedAt": "2026-12-09T07:50:07.745Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -106,7 +106,7 @@
         "date": "2026-09-01",
         "value": 2.4
       },
-      "verifiedAt": "2026-12-08T08:28:41.003Z",
+      "verifiedAt": "2026-12-09T07:50:07.745Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -119,7 +119,7 @@
         "date": "2026-09-01",
         "value": 3.0662710188
       },
-      "verifiedAt": "2026-12-08T08:28:41.003Z",
+      "verifiedAt": "2026-12-09T07:50:07.745Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -132,7 +132,7 @@
         "date": "2026-07-01",
         "value": 599455.9
       },
-      "verifiedAt": "2026-12-08T08:28:41.003Z",
+      "verifiedAt": "2026-12-09T07:50:07.745Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -142,10 +142,10 @@
       "source": "Federal Reserve Bank of St. Louis FRED",
       "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NIKKEI225",
       "latest": {
-        "date": "2026-12-07",
-        "value": 59623.36
+        "date": "2026-12-08",
+        "value": 60012.33
       },
-      "verifiedAt": "2026-12-08T08:28:41.003Z",
+      "verifiedAt": "2026-12-09T07:50:07.745Z",
       "dataStatus": "fresh_fetch"
     }
   ],
