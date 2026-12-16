@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "market-only-latest-public-reference; NOT KABU NOTE backend state",
-  "generatedAt": "2026-12-15T16:56:55.817Z",
+  "generatedAt": "2026-12-16T10:15:46.457Z",
   "status": "complete",
   "source": "Federal Reserve Bank of St. Louis FRED",
   "indicators": [
@@ -12,10 +12,10 @@
       "source": "Federal Reserve Bank of St. Louis FRED",
       "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
       "latest": {
-        "date": "2026-12-11",
-        "value": 4.88
+        "date": "2026-12-14",
+        "value": 4.86
       },
-      "verifiedAt": "2026-12-15T16:56:55.817Z",
+      "verifiedAt": "2026-12-16T10:15:46.457Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -25,10 +25,10 @@
       "source": "Federal Reserve Bank of St. Louis FRED",
       "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
       "latest": {
-        "date": "2026-12-11",
-        "value": 4.74
+        "date": "2026-12-14",
+        "value": 4.72
       },
-      "verifiedAt": "2026-12-15T16:56:55.817Z",
+      "verifiedAt": "2026-12-16T10:15:46.457Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -41,7 +41,7 @@
         "date": "2026-12-14",
         "value": 24.61
       },
-      "verifiedAt": "2026-12-15T16:56:55.817Z",
+      "verifiedAt": "2026-12-16T10:15:46.457Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -51,10 +51,10 @@
       "source": "Federal Reserve Bank of St. Louis FRED",
       "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF",
       "latest": {
-        "date": "2026-12-11",
+        "date": "2026-12-14",
         "value": 4.14
       },
-      "verifiedAt": "2026-12-15T16:56:55.817Z",
+      "verifiedAt": "2026-12-16T10:15:46.457Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -67,7 +67,7 @@
         "date": "2026-12-11",
         "value": 161.33
       },
-      "verifiedAt": "2026-12-15T16:56:55.817Z",
+      "verifiedAt": "2026-12-16T10:15:46.457Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -80,7 +80,7 @@
         "date": "2026-11-01",
         "value": 4
       },
-      "verifiedAt": "2026-12-15T16:56:55.817Z",
+      "verifiedAt": "2026-12-16T10:15:46.457Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -90,10 +90,10 @@
       "source": "Federal Reserve Bank of St. Louis FRED",
       "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRLTLT01JPM156N",
       "latest": {
-        "date": "2026-10-01",
-        "value": 2.755
+        "date": "2026-11-01",
+        "value": 2.64
       },
-      "verifiedAt": "2026-12-15T16:56:55.817Z",
+      "verifiedAt": "2026-12-16T10:15:46.457Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -103,10 +103,10 @@
       "source": "Federal Reserve Bank of St. Louis FRED",
       "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRHUTTTTJPM156S",
       "latest": {
-        "date": "2026-09-01",
+        "date": "2026-10-01",
         "value": 2.4
       },
-      "verifiedAt": "2026-12-15T16:56:55.817Z",
+      "verifiedAt": "2026-12-16T10:15:46.457Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -116,10 +116,10 @@
       "source": "Federal Reserve Bank of St. Louis FRED",
       "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=JPNPRMNTO01GYSAM",
       "latest": {
-        "date": "2026-09-01",
-        "value": 3.0662710188
+        "date": "2026-10-01",
+        "value": 0.688976378
       },
-      "verifiedAt": "2026-12-15T16:56:55.817Z",
+      "verifiedAt": "2026-12-16T10:15:46.457Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -132,7 +132,7 @@
         "date": "2026-07-01",
         "value": 599455.9
       },
-      "verifiedAt": "2026-12-15T16:56:55.817Z",
+      "verifiedAt": "2026-12-16T10:15:46.457Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -145,7 +145,7 @@
         "date": "2026-12-15",
         "value": 58198.21
       },
-      "verifiedAt": "2026-12-15T16:56:55.817Z",
+      "verifiedAt": "2026-12-16T10:15:46.457Z",
       "dataStatus": "fresh_fetch"
     }
   ],
