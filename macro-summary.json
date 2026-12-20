@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "market-only-latest-public-reference; NOT KABU NOTE backend state",
-  "generatedAt": "2026-12-19T02:29:49.602Z",
+  "generatedAt": "2026-12-20T02:11:35.652Z",
   "status": "partial",
   "source": "Federal Reserve Bank of St. Louis FRED",
   "indicators": [
@@ -28,7 +28,7 @@
         "date": "2026-12-17",
         "value": 4.81
       },
-      "verifiedAt": "2026-12-19T02:29:49.602Z",
+      "verifiedAt": "2026-12-20T02:11:35.652Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -106,8 +106,8 @@
         "date": "2026-10-01",
         "value": 2.4
       },
-      "verifiedAt": "2026-12-18T02:37:35.527Z",
-      "dataStatus": "cached_after_fetch_error"
+      "verifiedAt": "2026-12-20T02:11:35.652Z",
+      "dataStatus": "fresh_fetch"
     },
     {
       "id": "JPNPRMNTO01GYSAM",
@@ -146,7 +146,7 @@
         "value": 60482.35
       },
       "verifiedAt": "2026-12-19T02:29:49.602Z",
-      "dataStatus": "fresh_fetch"
+      "dataStatus": "cached_after_fetch_error"
     }
   ],
   "sourceErrors": [
@@ -175,15 +175,15 @@
       "reason": "HTTP 403"
     },
     {
-      "id": "LRHUTTTTJPM156S",
-      "reason": "HTTP 403"
-    },
-    {
       "id": "JPNPRMNTO01GYSAM",
       "reason": "HTTP 403"
     },
     {
       "id": "JPNRGDPEXP",
+      "reason": "HTTP 403"
+    },
+    {
+      "id": "NIKKEI225",
       "reason": "HTTP 403"
     }
   ],
