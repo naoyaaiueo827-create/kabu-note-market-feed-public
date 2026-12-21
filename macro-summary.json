@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "market-only-latest-public-reference; NOT KABU NOTE backend state",
-  "generatedAt": "2026-12-20T02:11:35.652Z",
+  "generatedAt": "2026-12-21T02:29:17.440Z",
   "status": "partial",
   "source": "Federal Reserve Bank of St. Louis FRED",
   "indicators": [
@@ -29,7 +29,7 @@
         "value": 4.81
       },
       "verifiedAt": "2026-12-20T02:11:35.652Z",
-      "dataStatus": "fresh_fetch"
+      "dataStatus": "cached_after_fetch_error"
     },
     {
       "id": "VIXCLS",
@@ -38,11 +38,11 @@
       "source": "Federal Reserve Bank of St. Louis FRED",
       "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
       "latest": {
-        "date": "2026-12-16",
-        "value": 23.77
+        "date": "2026-12-17",
+        "value": 20.38
       },
-      "verifiedAt": "2026-12-18T02:37:35.527Z",
-      "dataStatus": "cached_after_fetch_error"
+      "verifiedAt": "2026-12-21T02:29:17.440Z",
+      "dataStatus": "fresh_fetch"
     },
     {
       "id": "DFF",
@@ -51,11 +51,11 @@
       "source": "Federal Reserve Bank of St. Louis FRED",
       "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF",
       "latest": {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "value": 4.14
       },
-      "verifiedAt": "2026-12-18T02:37:35.527Z",
-      "dataStatus": "cached_after_fetch_error"
+      "verifiedAt": "2026-12-21T02:29:17.440Z",
+      "dataStatus": "fresh_fetch"
     },
     {
       "id": "DEXJPUS",
@@ -67,8 +67,8 @@
         "date": "2026-12-11",
         "value": 161.33
       },
-      "verifiedAt": "2026-12-18T02:37:35.527Z",
-      "dataStatus": "cached_after_fetch_error"
+      "verifiedAt": "2026-12-21T02:29:17.440Z",
+      "dataStatus": "fresh_fetch"
     },
     {
       "id": "UNRATE",
@@ -80,8 +80,8 @@
         "date": "2026-11-01",
         "value": 4
       },
-      "verifiedAt": "2026-12-18T02:37:35.527Z",
-      "dataStatus": "cached_after_fetch_error"
+      "verifiedAt": "2026-12-21T02:29:17.440Z",
+      "dataStatus": "fresh_fetch"
     },
     {
       "id": "IRLTLT01JPM156N",
@@ -93,8 +93,8 @@
         "date": "2026-11-01",
         "value": 2.64
       },
-      "verifiedAt": "2026-12-18T02:37:35.527Z",
-      "dataStatus": "cached_after_fetch_error"
+      "verifiedAt": "2026-12-21T02:29:17.440Z",
+      "dataStatus": "fresh_fetch"
     },
     {
       "id": "LRHUTTTTJPM156S",
@@ -106,7 +106,7 @@
         "date": "2026-10-01",
         "value": 2.4
       },
-      "verifiedAt": "2026-12-20T02:11:35.652Z",
+      "verifiedAt": "2026-12-21T02:29:17.440Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -132,8 +132,8 @@
         "date": "2026-07-01",
         "value": 599455.9
       },
-      "verifiedAt": "2026-12-18T02:37:35.527Z",
-      "dataStatus": "cached_after_fetch_error"
+      "verifiedAt": "2026-12-21T02:29:17.440Z",
+      "dataStatus": "fresh_fetch"
     },
     {
       "id": "NIKKEI225",
@@ -145,8 +145,8 @@
         "date": "2026-12-18",
         "value": 60482.35
       },
-      "verifiedAt": "2026-12-19T02:29:49.602Z",
-      "dataStatus": "cached_after_fetch_error"
+      "verifiedAt": "2026-12-21T02:29:17.440Z",
+      "dataStatus": "fresh_fetch"
     }
   ],
   "sourceErrors": [
@@ -155,35 +155,11 @@
       "reason": "HTTP 403"
     },
     {
-      "id": "VIXCLS",
-      "reason": "HTTP 403"
-    },
-    {
-      "id": "DFF",
-      "reason": "HTTP 403"
-    },
-    {
-      "id": "DEXJPUS",
-      "reason": "HTTP 403"
-    },
-    {
-      "id": "UNRATE",
-      "reason": "HTTP 403"
-    },
-    {
-      "id": "IRLTLT01JPM156N",
+      "id": "DGS2",
       "reason": "HTTP 403"
     },
     {
       "id": "JPNPRMNTO01GYSAM",
-      "reason": "HTTP 403"
-    },
-    {
-      "id": "JPNRGDPEXP",
-      "reason": "HTTP 403"
-    },
-    {
-      "id": "NIKKEI225",
       "reason": "HTTP 403"
     }
   ],
