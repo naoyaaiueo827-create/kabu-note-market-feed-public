@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "kind": "market-only-latest-public-reference; NOT KABU NOTE backend state",
-  "generatedAt": "2026-12-21T02:29:17.440Z",
-  "status": "partial",
+  "generatedAt": "2026-12-22T04:04:29.951Z",
+  "status": "complete",
   "source": "Federal Reserve Bank of St. Louis FRED",
   "indicators": [
     {
@@ -12,11 +12,11 @@
       "source": "Federal Reserve Bank of St. Louis FRED",
       "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
       "latest": {
-        "date": "2026-12-16",
-        "value": 4.9
+        "date": "2026-12-18",
+        "value": 4.98
       },
-      "verifiedAt": "2026-12-18T02:37:35.527Z",
-      "dataStatus": "cached_after_fetch_error"
+      "verifiedAt": "2026-12-22T04:04:29.951Z",
+      "dataStatus": "fresh_fetch"
     },
     {
       "id": "DGS2",
@@ -25,11 +25,11 @@
       "source": "Federal Reserve Bank of St. Louis FRED",
       "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
       "latest": {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "value": 4.81
       },
-      "verifiedAt": "2026-12-20T02:11:35.652Z",
-      "dataStatus": "cached_after_fetch_error"
+      "verifiedAt": "2026-12-22T04:04:29.951Z",
+      "dataStatus": "fresh_fetch"
     },
     {
       "id": "VIXCLS",
@@ -38,10 +38,10 @@
       "source": "Federal Reserve Bank of St. Louis FRED",
       "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
       "latest": {
-        "date": "2026-12-17",
-        "value": 20.38
+        "date": "2026-12-18",
+        "value": 17.39
       },
-      "verifiedAt": "2026-12-21T02:29:17.440Z",
+      "verifiedAt": "2026-12-22T04:04:29.951Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -51,10 +51,10 @@
       "source": "Federal Reserve Bank of St. Louis FRED",
       "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF",
       "latest": {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "value": 4.14
       },
-      "verifiedAt": "2026-12-21T02:29:17.440Z",
+      "verifiedAt": "2026-12-22T04:04:29.951Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -64,10 +64,10 @@
       "source": "Federal Reserve Bank of St. Louis FRED",
       "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS",
       "latest": {
-        "date": "2026-12-11",
-        "value": 161.33
+        "date": "2026-12-18",
+        "value": 161.67
       },
-      "verifiedAt": "2026-12-21T02:29:17.440Z",
+      "verifiedAt": "2026-12-22T04:04:29.951Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -80,7 +80,7 @@
         "date": "2026-11-01",
         "value": 4
       },
-      "verifiedAt": "2026-12-21T02:29:17.440Z",
+      "verifiedAt": "2026-12-22T04:04:29.951Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -93,7 +93,7 @@
         "date": "2026-11-01",
         "value": 2.64
       },
-      "verifiedAt": "2026-12-21T02:29:17.440Z",
+      "verifiedAt": "2026-12-22T04:04:29.951Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -106,7 +106,7 @@
         "date": "2026-10-01",
         "value": 2.4
       },
-      "verifiedAt": "2026-12-21T02:29:17.440Z",
+      "verifiedAt": "2026-12-22T04:04:29.951Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -119,8 +119,8 @@
         "date": "2026-10-01",
         "value": 0.688976378
       },
-      "verifiedAt": "2026-12-18T02:37:35.527Z",
-      "dataStatus": "cached_after_fetch_error"
+      "verifiedAt": "2026-12-22T04:04:29.951Z",
+      "dataStatus": "fresh_fetch"
     },
     {
       "id": "JPNRGDPEXP",
@@ -132,7 +132,7 @@
         "date": "2026-07-01",
         "value": 599455.9
       },
-      "verifiedAt": "2026-12-21T02:29:17.440Z",
+      "verifiedAt": "2026-12-22T04:04:29.951Z",
       "dataStatus": "fresh_fetch"
     },
     {
@@ -142,27 +142,14 @@
       "source": "Federal Reserve Bank of St. Louis FRED",
       "sourceUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NIKKEI225",
       "latest": {
-        "date": "2026-12-18",
-        "value": 60482.35
+        "date": "2026-12-21",
+        "value": 61438.76
       },
-      "verifiedAt": "2026-12-21T02:29:17.440Z",
+      "verifiedAt": "2026-12-22T04:04:29.951Z",
       "dataStatus": "fresh_fetch"
     }
   ],
-  "sourceErrors": [
-    {
-      "id": "DGS10",
-      "reason": "HTTP 403"
-    },
-    {
-      "id": "DGS2",
-      "reason": "HTTP 403"
-    },
-    {
-      "id": "JPNPRMNTO01GYSAM",
-      "reason": "HTTP 403"
-    }
-  ],
+  "sourceErrors": [],
   "warnings": [
     "Values are latest published observations, not necessarily current trading prices.",
     "Series frequency differs; Japanese 10-year yield in this feed is a monthly average.",
